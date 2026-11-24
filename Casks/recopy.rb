@@ -1,6 +1,6 @@
 cask "recopy" do
-  version "0.14.1"
-  sha256 "7f22cb8b227ee9ead520d7be0bca7ae79a5b3598ce60ac1afaa7846b324b3186"
+  version "0.15.0"
+  sha256 "b2acfab42c55068349e7f788f635cf30687a8965425410e0c8a7e970f6a23ece"
 
   url "https://github.com/lazycatlabs/recopy/releases/download/v#{version}/ReCopy-#{version}.zip"
   name "ReCopy"
