@@ -1,6 +1,6 @@
 cask "trackpad-rotator" do
-  version "1.7.0"
-  sha256 "3178c356ebf35883f6a656b425dd2ac2c147402c97e4bd94830f3923a7bc21f3"
+  version "1.8.0"
+  sha256 "ce787247b5392ae7b1675948358594a04c66b049903013d0cec974a3cc5b8f51"
 
   url "https://github.com/lazycatlabs/trackpad_rotator/releases/download/v#{version}/TrackpadRotator-#{version}.zip"
   name "Trackpad Rotator"
